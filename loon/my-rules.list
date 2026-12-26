@@ -1,0 +1,5 @@
+# Shirley personal Loon rules
+# Import as remote rule, policy DIRECT for whitelist section is embedded per-line
+IP-CIDR,202.90.108.13/32,DIRECT,no-resolve
+IP-CIDR,202.90.110.46/32,DIRECT,no-resolve
+DOMAIN-SUFFIX,roiplusad.com,REJECT
