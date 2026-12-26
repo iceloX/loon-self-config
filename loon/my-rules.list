@@ -1,3 +1,0 @@
-# Shirley 个人规则 - 策略选 DIRECT，REJECT 行单独见 reject-personal.list
-IP-CIDR,202.90.108.13/32,no-resolve
-IP-CIDR,202.90.110.46/32,no-resolve
