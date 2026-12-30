@@ -22,6 +22,9 @@ DOMAIN-SUFFIX,growth-pa.googleapis.com
 DOMAIN-SUFFIX,notifications-pa.googleapis.com
 DOMAIN-SUFFIX,oauthaccountmanager.googleapis.com
 DOMAIN-SUFFIX,apis.google.com
+DOMAIN,www.googleapis.com
+DOMAIN,oauth2.googleapis.com
+DOMAIN-SUFFIX,clients6.google.com
 DOMAIN-KEYWORD,colab
 DOMAIN-KEYWORD,developerprofiles
 DOMAIN-KEYWORD,gemini
